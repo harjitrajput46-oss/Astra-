@@ -52,24 +52,129 @@
                 android:textSize="13sp"/>
 
             <TextView
-                android:layout_width="wrap_content"
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080D18"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="ENTER YOUR WORLD"
+                android:layout_weight="1"
+                android:text="ASTRA"
                 android:textColor="#FFFFFF"
-                android:textSize="30sp"
+                android:textSize="28sp"
                 android:textStyle="bold"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="Everything you love, in one place."
-                android:textColor="#C4D3E8"
-                android:textSize="15sp"/>
-
+                android:text="⌕   ⚙"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"/>
         </LinearLayout>
 
+        <!-- NAVIGATION -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HOME"
+                    android:textColor="#72B8FF"
+                    android:textStyle="bold"
+                    android:padding="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MOVIES"
+                    android:textColor="#B8C9E5"
+                    android:padding="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SHOWS"
+                    android:textColor="#B8C9E5"
+                    android:padding="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="APPS"
+                    android:textColor="#B8C9E5"
+                    android:padding="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LIBRARY"
+                    android:textColor="#B8C9E5"
+                    android:padding="12dp"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- FEATURED BANNER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="210dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:padding="25dp"
+            android:background="#172D4A70">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WELCOME TO YOUR WORLD"
+                android:textColor="#72B8FF"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="ENTERTAINMENT\nREIMAGINED."
+                android:textColor="#FFFFFF"
+                android:textSize="29sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Discover your favourite apps."
+                android:textColor="#C1D0E5"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- APPS -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -82,7 +187,7 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="110dp"
-            android:layout_marginTop="15dp"
+            android:layout_marginTop="14dp"
             android:orientation="horizontal">
 
             <TextView
@@ -115,13 +220,32 @@
                 android:layout_weight="1"
                 android:layout_margin="5dp"
                 android:gravity="center"
-                android:text="PRIME VIDEO"
+                android:text="PRIME"
                 android:textColor="#FFFFFF"
                 android:textStyle="bold"
                 android:background="#263B536F"
                 android:focusable="true"/>
-
         </LinearLayout>
+
+        <!-- CONTINUE WATCHING -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="CONTINUE WATCHING"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="YOUR NEXT EXPERIENCE"
+            android:textColor="#B8C9E5"
+            android:textSize="17sp"
+            android:background="#17253648"/>
 
     </LinearLayout>
 </ScrollView>
