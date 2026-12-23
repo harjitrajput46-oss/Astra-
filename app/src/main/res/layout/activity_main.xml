@@ -1,57 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#080D18"
-    android:fillViewport="true">
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="24dp">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="ASTRA"
-                android:textColor="#FFFFFF"
-                android:textSize="28sp"
-                android:textStyle="bold"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="HOME     MOVIES     APPS     LIBRARY"
-                android:textColor="#B8C9E5"
-                android:textSize="13sp"/>
-
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="190dp"
-            android:layout_marginTop="25dp"
-            android:background="#172B4666"
-            android:gravity="center_vertical"
-            android:orientation="vertical"
-            android:padding="25dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="WELCOME TO ASTRA"
-                android:textColor="#72B8FF"
-                android:textSize="13sp"/>
-
-            <TextView
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -65,34 +12,18 @@
         android:orientation="vertical"
         android:padding="22dp">
 
-        <!-- HEADER -->
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:layout_width="wrap_content"
             android:layout_height="55dp"
             android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:text="ASTRA"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold" />
 
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="ASTRA"
-                android:textColor="#FFFFFF"
-                android:textSize="28sp"
-                android:textStyle="bold"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="⌕   ⚙"
-                android:textColor="#FFFFFF"
-                android:textSize="25sp"/>
-        </LinearLayout>
-
-        <!-- NAVIGATION -->
         <HorizontalScrollView
             android:layout_width="match_parent"
-            android:layout_height="45dp"
+            android:layout_height="50dp"
             android:scrollbars="none">
 
             <LinearLayout
@@ -104,66 +35,64 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:padding="12dp"
                     android:text="HOME"
-                    android:textColor="#72B8FF"
-                    android:textStyle="bold"
-                    android:padding="12dp"/>
+                    android:textColor="#72B8FF" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:padding="12dp"
                     android:text="MOVIES"
-                    android:textColor="#B8C9E5"
-                    android:padding="12dp"/>
+                    android:textColor="#B8C9E5" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:padding="12dp"
                     android:text="SHOWS"
-                    android:textColor="#B8C9E5"
-                    android:padding="12dp"/>
+                    android:textColor="#B8C9E5" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:padding="12dp"
                     android:text="APPS"
-                    android:textColor="#B8C9E5"
-                    android:padding="12dp"/>
+                    android:textColor="#B8C9E5" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:padding="12dp"
                     android:text="LIBRARY"
-                    android:textColor="#B8C9E5"
-                    android:padding="12dp"/>
+                    android:textColor="#B8C9E5" />
             </LinearLayout>
         </HorizontalScrollView>
 
-        <!-- FEATURED BANNER -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="210dp"
             android:layout_marginTop="20dp"
-            android:orientation="vertical"
+            android:background="#172D4A"
             android:gravity="center_vertical"
-            android:padding="25dp"
-            android:background="#172D4A70">
+            android:orientation="vertical"
+            android:padding="25dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="WELCOME TO YOUR WORLD"
                 android:textColor="#72B8FF"
-                android:textSize="13sp"/>
+                android:textSize="13sp" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:text="ENTERTAINMENT\nREIMAGINED."
+                android:text="ENTERTAINMENT&#10;REIMAGINED."
                 android:textColor="#FFFFFF"
                 android:textSize="29sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -171,10 +100,9 @@
                 android:layout_marginTop="10dp"
                 android:text="Discover your favourite apps."
                 android:textColor="#C1D0E5"
-                android:textSize="14sp"/>
+                android:textSize="14sp" />
         </LinearLayout>
 
-        <!-- APPS -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -182,7 +110,7 @@
             android:text="YOUR APPS"
             android:textColor="#FFFFFF"
             android:textSize="21sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -195,39 +123,38 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="5dp"
+                android:background="#263B53"
+                android:focusable="true"
                 android:gravity="center"
                 android:text="NETFLIX"
                 android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                android:background="#263B536F"
-                android:focusable="true"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="5dp"
+                android:background="#263B53"
+                android:focusable="true"
                 android:gravity="center"
                 android:text="YOUTUBE"
                 android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                android:background="#263B536F"
-                android:focusable="true"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="5dp"
+                android:background="#263B53"
+                android:focusable="true"
                 android:gravity="center"
                 android:text="PRIME"
                 android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                android:background="#263B536F"
-                android:focusable="true"/>
+                android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- CONTINUE WATCHING -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -235,17 +162,17 @@
             android:text="CONTINUE WATCHING"
             android:textColor="#FFFFFF"
             android:textSize="20sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="100dp"
             android:layout_marginTop="12dp"
+            android:background="#172536"
             android:gravity="center"
             android:text="YOUR NEXT EXPERIENCE"
             android:textColor="#B8C9E5"
-            android:textSize="17sp"
-            android:background="#17253648"/>
+            android:textSize="17sp" />
 
     </LinearLayout>
 </ScrollView>
